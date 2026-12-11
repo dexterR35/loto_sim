@@ -1,0 +1,81 @@
+{
+  "actual_numbers": [
+    32,
+    22,
+    41,
+    42,
+    30,
+    17
+  ],
+  "evaluated_at": "2026-12-11T08:37:56+00:00",
+  "evaluation_version": "649-evaluation-v2",
+  "metrics": {
+    "average_rank_of_winning_numbers": 27.66666667,
+    "brier_score": 0.113241097,
+    "calibration_curve": [
+      {
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "count": 15,
+        "mean_probability": 0.06332006,
+        "observed_rate": 0.2
+      },
+      {
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "count": 32,
+        "mean_probability": 0.14187867,
+        "observed_rate": 0.09375
+      },
+      {
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "count": 2,
+        "mean_probability": 0.25504088,
+        "observed_rate": 0.0
+      }
+    ],
+    "calibration_error": 0.0836815976,
+    "hits_at_10": 1,
+    "hits_at_6": 0,
+    "log_loss": 0.3995678971,
+    "mean_reciprocal_rank": 0.14285714,
+    "ndcg_at_10": 0.10086747,
+    "ndcg_at_6": 0.0,
+    "precision_at_10": 0.1,
+    "precision_at_6": 0.0,
+    "ranks_of_winning_numbers": [
+      7,
+      16,
+      20,
+      38,
+      40,
+      45
+    ],
+    "recall_at_10": 0.16666667,
+    "recall_at_6": 0.0,
+    "top_10": [
+      5,
+      11,
+      6,
+      21,
+      3,
+      36,
+      32,
+      7,
+      16,
+      13
+    ],
+    "top_6": [
+      5,
+      11,
+      6,
+      21,
+      3,
+      36
+    ]
+  },
+  "prediction_created_at": "2026-12-06T23:32:29+00:00",
+  "prediction_id": "d1f897c0ae46a8e5bd6c3d01",
+  "target_draw_date": "2026-12-10"
+}

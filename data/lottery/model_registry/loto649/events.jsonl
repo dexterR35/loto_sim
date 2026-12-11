@@ -73,3 +73,5 @@
 {"event": "model_status_changed", "model_id": "sk-2a7e88d4d8d81156f4", "reason": "Rejected: temporal NDCG@10 gain -0.037087 is below the promotion threshold", "status": "rejected", "timestamp": "2026-12-04T09:14:23+00:00"}
 {"event": "model_registered", "model_id": "sk-bc088d0c92f79e98dd", "status": "candidate", "timestamp": "2026-12-06T23:32:29+00:00"}
 {"event": "model_status_changed", "model_id": "sk-bc088d0c92f79e98dd", "reason": "Rejected: temporal NDCG@10 gain -0.043812 is below the promotion threshold", "status": "rejected", "timestamp": "2026-12-06T23:32:29+00:00"}
+{"event": "model_registered", "model_id": "sk-23c9cba552edf04516", "status": "candidate", "timestamp": "2026-12-11T08:38:21+00:00"}
+{"event": "model_status_changed", "model_id": "sk-23c9cba552edf04516", "reason": "Rejected: temporal NDCG@10 gain -0.052216 is below the promotion threshold", "status": "rejected", "timestamp": "2026-12-11T08:38:21+00:00"}
