@@ -5777,6 +5777,160 @@
         "2026-05-17",
         "2026-12-10"
       ]
+    },
+    {
+      "artifact_path": "data/lottery/ml_models/loto649_sk-cc60addfd7b94393bc.pkl",
+      "backtest_metrics": {
+        "average_rank_of_winning_numbers": 23.8361111113,
+        "brier_score": 0.1074660088,
+        "calibration_error": 0.003716459,
+        "draws": 60,
+        "hits_at_10": 1.3166666667,
+        "hits_at_6": 0.7666666667,
+        "log_loss": 0.3718437546,
+        "ndcg_at_10": 0.174861016,
+        "ndcg_at_6": 0.1237912765
+      },
+      "created_at": "2026-12-14T07:08:28+00:00",
+      "dataset_hash": "d371d2eb8acbb1a845baae6cda4a0d271e772215b70c53ad5111911337ae6323",
+      "ensemble_weight_search": {
+        "method": "simplex_grid_0.1",
+        "objective": "maximize NDCG@10, then minimize Brier score",
+        "tuning_metrics": {
+          "average_rank_of_winning_numbers": 24.3416666672,
+          "brier_score": 0.107490949,
+          "calibration_error": 0.001828731,
+          "draws": 60,
+          "hits_at_10": 1.35,
+          "hits_at_6": 0.9166666667,
+          "log_loss": 0.3719182074,
+          "ndcg_at_10": 0.1795340798,
+          "ndcg_at_6": 0.1384212002
+        },
+        "tuning_range": [
+          "2025-10-12",
+          "2026-05-17"
+        ]
+      },
+      "ensemble_weights": {
+        "monte_carlo": 0.1,
+        "sklearn": 0.9,
+        "statistics": 0.0
+      },
+      "experiment_config_hash": "1519b5463a7fd53a47b9424d7b324573230d1534b2e27d5daaba9607e505df53",
+      "experiment_id": "sk-cc60addfd7b94393bc",
+      "feature_version": "649-features-v2",
+      "git_commit": "a57cefad760fad05d04191d9772bb3d9c7355b77",
+      "hyperparameters": {
+        "C": 0.35,
+        "alpha": 1.0,
+        "class_weight": null,
+        "dual": "deprecated",
+        "fit_intercept": true,
+        "intercept_scaling": "deprecated",
+        "l1_ratio": 0.0,
+        "max_iter": 600,
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "leakage_audit": {
+        "passed": true,
+        "rows_checked": 34300,
+        "rule": "history_end_date < target_date for every training and validation row"
+      },
+      "model_id": "sk-cc60addfd7b94393bc",
+      "model_only_validation_metrics": {
+        "average_rank_of_winning_numbers": 23.7972222218,
+        "brier_score": 0.1073640036,
+        "calibration_error": 0.0008151981,
+        "draws": 60,
+        "hits_at_10": 1.2833333333,
+        "hits_at_6": 0.75,
+        "log_loss": 0.3713231139,
+        "ndcg_at_10": 0.1719655818,
+        "ndcg_at_6": 0.1224993052
+      },
+      "model_type": "sklearn_logistic_ranker",
+      "period_stability": [
+        {
+          "baseline_ndcg_at_10": 0.160364684,
+          "draws": 30,
+          "ndcg_at_10": 0.2029772773,
+          "ndcg_gain": 0.0426125933,
+          "period": "early"
+        },
+        {
+          "baseline_ndcg_at_10": 0.109293138,
+          "draws": 30,
+          "ndcg_at_10": 0.1467447547,
+          "ndcg_gain": 0.0374516167,
+          "period": "late"
+        }
+      ],
+      "seed": 42,
+      "status": "rejected",
+      "status_reason": "Rejected: temporal NDCG@10 gain -0.048463 is below the promotion threshold",
+      "status_updated_at": "2026-12-14T07:08:28+00:00",
+      "train_range": [
+        "2019-10-17",
+        "2025-10-09"
+      ],
+      "training_end_date": "2025-10-05",
+      "training_protocol": "sklearn-temporal-v3",
+      "validation_baseline_random": {
+        "average_rank_of_winning_numbers": 25.2694444443,
+        "brier_score": 0.107455227,
+        "calibration_error": 0.0,
+        "draws": 60,
+        "hits_at_10": 1.1666666667,
+        "hits_at_6": 0.7,
+        "log_loss": 0.3717761799,
+        "ndcg_at_10": 0.1527945375,
+        "ndcg_at_6": 0.1093226262
+      },
+      "validation_baseline_statistics": {
+        "average_rank_of_winning_numbers": 25.6305555555,
+        "brier_score": 0.1108625461,
+        "calibration_error": 0.0522800302,
+        "draws": 60,
+        "hits_at_10": 1.0666666667,
+        "hits_at_6": 0.5333333333,
+        "log_loss": 0.3911531013,
+        "ndcg_at_10": 0.134828911,
+        "ndcg_at_6": 0.0847274803
+      },
+      "validation_metrics": {
+        "average_rank_of_winning_numbers": 23.8361111113,
+        "brier_score": 0.1074660088,
+        "calibration_error": 0.003716459,
+        "draws": 60,
+        "hits_at_10": 1.3166666667,
+        "hits_at_6": 0.7666666667,
+        "log_loss": 0.3718437546,
+        "ndcg_at_10": 0.174861016,
+        "ndcg_at_6": 0.1237912765
+      },
+      "validation_mode": "chronological_holdout_with_walk_forward_feature_frames",
+      "validation_random_comparison": {
+        "effect_size": 0.35640205,
+        "empirical_p_value": 0.32867133,
+        "metric": "mean_hits_at_6",
+        "model_value": 0.76666667,
+        "percentile": 0.672,
+        "random_95_interval": [
+          0.55,
+          0.93333333
+        ],
+        "random_mean": 0.73261667,
+        "random_strategies": 1000
+      },
+      "validation_range": [
+        "2026-05-21",
+        "2026-12-13"
+      ]
     }
   ],
   "version": 1
